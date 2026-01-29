@@ -1,7 +1,9 @@
 {
   "name": "dougain-nextjs",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "抖创利 / DouGain - Plataforma de monetización para creadores de Douyin en BNB Chain",
+  "author": "odiseo159-beep",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
